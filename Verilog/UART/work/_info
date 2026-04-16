@@ -1,0 +1,285 @@
+m255
+K4
+z2
+!s11f vlog 2022.3 2022.07, Jul 18 2022
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/modelsim_dlx64_2022.3/examples
+vEdgeDetector
+Z0 !s110 1765167027
+!i10b 1
+!s100 NFk20^CX?_U=YPW4[Ld5M1
+InhF7nVUQS;[_2PlTPfc6l1
+Z1 dC:/Users/miles/Documents/School/01_HD/UART
+w1759692397
+8C:/Users/miles/Documents/School/01_HD/UART/EdgeDetector.v
+FC:/Users/miles/Documents/School/01_HD/UART/EdgeDetector.v
+!i122 469
+L0 3 17
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 OP;L;2022.3;75
+r1
+!s85 0
+31
+Z4 !s108 1765167027.000000
+!s107 C:/Users/miles/Documents/School/01_HD/UART/EdgeDetector.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/UART/EdgeDetector.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+n@edge@detector
+vshift_reg
+!s110 1763492508
+!i10b 1
+!s100 a5;=_dP1QP28O97N^mXkO0
+IImEg]S:B^kd8hgThV2CCV2
+R1
+w1762369591
+8C:/Users/miles/Documents/School/01_HD/UART/shift_reg.v
+FC:/Users/miles/Documents/School/01_HD/UART/shift_reg.v
+!i122 24
+L0 1 34
+R2
+R3
+r1
+!s85 0
+31
+!s108 1763492508.000000
+!s107 C:/Users/miles/Documents/School/01_HD/UART/shift_reg.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/UART/shift_reg.v|
+!i113 1
+R5
+R6
+vshift_reg10
+R0
+!i10b 1
+!s100 5TI<EUb_4=o?;T8Kc>mi=1
+IR_Tna@9l:Ho@`ej]NLM@92
+R1
+w1764448568
+8C:\Users\miles\Documents\School\01_HD\UART\shift_reg.v
+FC:\Users\miles\Documents\School\01_HD\UART\shift_reg.v
+!i122 466
+L0 1 43
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\UART\shift_reg.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\UART\shift_reg.v|
+!i113 1
+R5
+R6
+vshift_regTX
+R0
+!i10b 1
+!s100 MBQU?8P?[EfOGKZRZ@8RZ3
+IVRIOcgWX<LEEQDfKP6z@l0
+R1
+w1765166894
+8C:\Users\miles\Documents\School\01_HD\UART\shift_regTX.v
+FC:\Users\miles\Documents\School\01_HD\UART\shift_regTX.v
+!i122 472
+L0 1 24
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\UART\shift_regTX.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\UART\shift_regTX.v|
+!i113 1
+R5
+R6
+nshift_reg@t@x
+vStateMachine
+R0
+!i10b 1
+!s100 :Am@Zk1i@Q9=@aUcJen5h1
+Icf[C01XTN3V>GL9U7`flH0
+R1
+w1764445632
+8C:\Users\miles\Documents\School\01_HD\UART\StateMachine.v
+FC:\Users\miles\Documents\School\01_HD\UART\StateMachine.v
+!i122 467
+L0 1 73
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\UART\StateMachine.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\UART\StateMachine.v|
+!i113 1
+R5
+R6
+n@state@machine
+vStateMachineTX
+R0
+!i10b 1
+!s100 BdASi<3ZGdKf1n7Z<A6lh3
+I=CT`^:iaRh_g:Y<fMJX<L1
+R1
+w1765166956
+8C:\Users\miles\Documents\School\01_HD\UART\StateMachineTX.v
+FC:\Users\miles\Documents\School\01_HD\UART\StateMachineTX.v
+!i122 471
+L0 1 100
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\UART\StateMachineTX.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\UART\StateMachineTX.v|
+!i113 1
+R5
+R6
+n@state@machine@t@x
+vtb_Timer_100ms
+Z7 !s110 1765167026
+!i10b 1
+!s100 VW;]lDniz2:Qmc[YR5=H:0
+I]zk5mzQ@nZjZCTl6lXGIX2
+R1
+w1763052651
+8C:/Users/miles/Documents/School/01_HD/UART/tb_Timer_8_68us.v
+FC:/Users/miles/Documents/School/01_HD/UART/tb_Timer_8_68us.v
+!i122 464
+L0 3 20
+R2
+R3
+r1
+!s85 0
+31
+Z8 !s108 1765167026.000000
+!s107 C:/Users/miles/Documents/School/01_HD/UART/tb_Timer_8_68us.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/UART/tb_Timer_8_68us.v|
+!i113 1
+R5
+R6
+ntb_@timer_100ms
+vtb_UART
+R0
+!i10b 1
+!s100 :9>J;lB`:f9]eCn=bgJW<3
+InHQI7@nTBLK`@P0NP[X]22
+R1
+w1763503377
+8C:/Users/miles/Documents/School/01_HD/UART/tb_UART.v
+FC:/Users/miles/Documents/School/01_HD/UART/tb_UART.v
+!i122 468
+Z9 L0 3 26
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/miles/Documents/School/01_HD/UART/tb_UART.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/UART/tb_UART.v|
+!i113 1
+R5
+R6
+ntb_@u@a@r@t
+vTimer
+R0
+!i10b 1
+!s100 89CVg?C^6aDlLTTT]k2lC1
+IY;`;WK_2GgE?[j]9R7iId3
+R1
+w1763511854
+8C:/Users/miles/Documents/School/01_HD/UART/Timer.v
+FC:/Users/miles/Documents/School/01_HD/UART/Timer.v
+!i122 465
+R9
+R2
+R3
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/miles/Documents/School/01_HD/UART/Timer.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/UART/Timer.v|
+!i113 1
+R5
+R6
+n@timer
+vTimer_4_34us
+R0
+!i10b 1
+!s100 h:Lo678IaNg::1hCLe3T`2
+IWY^QkUfEcD1IVbc_4G?Qo0
+R1
+w1765167015
+8C:\Users\miles\Documents\School\01_HD\UART\Timer_4_34us.v
+FC:\Users\miles\Documents\School\01_HD\UART\Timer_4_34us.v
+!i122 470
+Z10 L0 2 21
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\UART\Timer_4_34us.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\UART\Timer_4_34us.v|
+!i113 1
+R5
+R6
+n@timer_4_34us
+vTimer_8_68us
+R7
+!i10b 1
+!s100 g3Jed6mFJCM2H46UhKQ5U2
+I=E8FF?GncZSaRz2MH[SG`0
+R1
+w1765167011
+8C:\Users\miles\Documents\School\01_HD\UART\Timer_8_68us.v
+FC:\Users\miles\Documents\School\01_HD\UART\Timer_8_68us.v
+!i122 462
+R10
+R2
+R3
+r1
+!s85 0
+31
+R8
+!s107 C:\Users\miles\Documents\School\01_HD\UART\Timer_8_68us.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\UART\Timer_8_68us.v|
+!i113 1
+R5
+R6
+n@timer_8_68us
+vUART
+R7
+!i10b 1
+!s100 ;jo4zj4OeRAMJADDfZ@:10
+I3b:S2YP0A>mhf1ka6<:<K0
+R1
+w1765166866
+8C:\Users\miles\Documents\School\01_HD\UART\UART.v
+FC:\Users\miles\Documents\School\01_HD\UART\UART.v
+!i122 463
+L0 1 46
+R2
+R3
+r1
+!s85 0
+31
+R8
+!s107 C:\Users\miles\Documents\School\01_HD\UART\UART.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\UART\UART.v|
+!i113 1
+R5
+R6
+n@u@a@r@t

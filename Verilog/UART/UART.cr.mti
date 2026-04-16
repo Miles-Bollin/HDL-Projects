@@ -1,0 +1,78 @@
+C:/Users/miles/Documents/School/01_HD/UART/UART.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\UART\UART.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module UART
+
+Top level modules:
+	UART
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/UART/Timer_8_68us.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\UART\Timer_8_68us.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module Timer_8_68us
+
+Top level modules:
+	Timer_8_68us
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/UART/Timer.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/UART/Timer.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module Timer
+
+Top level modules:
+	Timer
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/UART/tb_UART.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/UART/tb_UART.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_UART
+
+Top level modules:
+	tb_UART
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/UART/StateMachineTX.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\UART\StateMachineTX.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module StateMachineTX
+
+Top level modules:
+	StateMachineTX
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/UART/Timer_4_34us.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\UART\Timer_4_34us.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module Timer_4_34us
+
+Top level modules:
+	Timer_4_34us
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/UART/tb_Timer_8_68us.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/UART/tb_Timer_8_68us.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_Timer_100ms
+
+Top level modules:
+	tb_Timer_100ms
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/UART/StateMachine.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\UART\StateMachine.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module StateMachine
+
+Top level modules:
+	StateMachine
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/UART/shift_regTX.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\UART\shift_regTX.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module shift_regTX
+
+Top level modules:
+	shift_regTX
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/UART/shift_reg.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\UART\shift_reg.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module shift_reg10
+
+Top level modules:
+	shift_reg10
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/UART/EdgeDetector.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/UART/EdgeDetector.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module EdgeDetector
+
+Top level modules:
+	EdgeDetector
+
+} {} {}}

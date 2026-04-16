@@ -1,0 +1,216 @@
+m255
+K4
+z2
+!s11f vlog 2022.3 2022.07, Jul 18 2022
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/miles/Documents/School/01_HD
+vEdgeDetector
+Z0 !s110 1762379331
+!i10b 1
+!s100 NFk20^CX?_U=YPW4[Ld5M1
+IXb<:OI?U5UW1^g9FGC5_z2
+Z1 dC:/Users/miles/Documents/School/01_HD/01_MorseCode
+w1759692397
+8C:/Users/miles/Documents/School/01_HD/01_MorseCode/EdgeDetector.v
+FC:/Users/miles/Documents/School/01_HD/01_MorseCode/EdgeDetector.v
+!i122 332
+L0 3 17
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 OP;L;2022.3;75
+r1
+!s85 0
+31
+Z4 !s108 1762379331.000000
+!s107 C:/Users/miles/Documents/School/01_HD/01_MorseCode/EdgeDetector.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/01_MorseCode/EdgeDetector.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+n@edge@detector
+vMorseCode
+R0
+!i10b 1
+!s100 N=HHdPKG4@o[M5cl_bNHb0
+I827^<^9=d4XYz=I=m6mUG0
+R1
+w1762378806
+8C:\Users\miles\Documents\School\01_HD\01_MorseCode\MorseCode.v
+FC:\Users\miles\Documents\School\01_HD\01_MorseCode\MorseCode.v
+!i122 331
+L0 1 43
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\01_MorseCode\MorseCode.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\01_MorseCode\MorseCode.v|
+!i113 1
+R5
+R6
+n@morse@code
+vshift_reg
+R0
+!i10b 1
+!s100 a5;=_dP1QP28O97N^mXkO0
+IzSZ;hlHBPe:1bX^g7C<c:3
+R1
+w1762369591
+8C:\Users\miles\Documents\School\01_HD\01_MorseCode\shift_reg.v
+FC:\Users\miles\Documents\School\01_HD\01_MorseCode\shift_reg.v
+!i122 327
+L0 1 34
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\01_MorseCode\shift_reg.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\01_MorseCode\shift_reg.v|
+!i113 1
+R5
+R6
+vStateMachine_Morse
+R0
+!i10b 1
+!s100 <;GlC4gLZ>fCEgUZNWK^L3
+If[Y=[8CmH`G]J7B6ZmKM:0
+R1
+w1762379324
+8C:\Users\miles\Documents\School\01_HD\01_MorseCode\StateMachine_Morse.v
+FC:\Users\miles\Documents\School\01_HD\01_MorseCode\StateMachine_Morse.v
+!i122 325
+L0 1 92
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\01_MorseCode\StateMachine_Morse.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\01_MorseCode\StateMachine_Morse.v|
+!i113 1
+R5
+R6
+n@state@machine_@morse
+vSynchronizer
+R0
+!i10b 1
+!s100 nE`Z3QdHSaA@;iH?e<iCZ2
+I06i6Woc3C1F6jCkbHdbNM3
+R1
+w1762375461
+8C:/Users/miles/Documents/School/01_HD/01_MorseCode/Synchronizer.v
+FC:/Users/miles/Documents/School/01_HD/01_MorseCode/Synchronizer.v
+!i122 330
+L0 3 15
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/miles/Documents/School/01_HD/01_MorseCode/Synchronizer.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/01_MorseCode/Synchronizer.v|
+!i113 1
+R5
+R6
+n@synchronizer
+vtb_MorseCode
+!s110 1762379330
+!i10b 1
+!s100 A]kiLoRPJkg@2Wibg^dXX0
+IP=GiVSZZ_Fj4^jU89B7=33
+R1
+w1762361782
+8C:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_MorseCode.v
+FC:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_MorseCode.v
+!i122 324
+L0 3 23
+R2
+R3
+r1
+!s85 0
+31
+!s108 1762379330.000000
+!s107 C:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_MorseCode.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_MorseCode.v|
+!i113 1
+R5
+R6
+ntb_@morse@code
+vtb_shift_reg
+R0
+!i10b 1
+!s100 1DzJLB0e;6oZfb2^:>_zT3
+Ieha5HYzoOha5FLG5j;ZKX2
+R1
+w1762363353
+8C:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_shift_reg.v
+FC:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_shift_reg.v
+!i122 326
+L0 3 45
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_shift_reg.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_shift_reg.v|
+!i113 1
+R5
+R6
+vtb_StateMachine_Morse
+R0
+!i10b 1
+!s100 J2;_H6j?b:F^_zYiGG9XB0
+IW1a=`@KB;SP]le;]S54DZ3
+R1
+w1762370811
+8C:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_StateMachine_Morse.v
+FC:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_StateMachine_Morse.v
+!i122 328
+L0 3 36
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_StateMachine_Morse.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_StateMachine_Morse.v|
+!i113 1
+R5
+R6
+ntb_@state@machine_@morse
+vTimer
+R0
+!i10b 1
+!s100 dm=4:g[QR;kzOUWdbeLM>0
+IVEB[Pk2CjR1lnAU1gobPI2
+R1
+w1760807300
+8C:/Users/miles/Documents/School/01_HD/01_MorseCode/Timer.v
+FC:/Users/miles/Documents/School/01_HD/01_MorseCode/Timer.v
+!i122 329
+L0 3 28
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/miles/Documents/School/01_HD/01_MorseCode/Timer.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/01_MorseCode/Timer.v|
+!i113 1
+R5
+R6
+n@timer

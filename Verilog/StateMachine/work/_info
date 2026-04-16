@@ -1,0 +1,125 @@
+m255
+K4
+z2
+!s11f vlog 2022.3 2022.07, Jul 18 2022
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/modelsim_dlx64_2022.3/examples
+vhex_to_7_seg
+Z0 !s110 1760815758
+!i10b 1
+!s100 2l5P>l>o3<6M@a_TYEo:R1
+I9<TPeZnDc3BKiiH8_H@0G1
+Z1 dC:/Users/miles/Documents/School/01_HD/StateMachine
+w1760803716
+8C:/Users/miles/Documents/School/01_HD/StateMachine/hex_to_7_seg.v
+FC:/Users/miles/Documents/School/01_HD/StateMachine/hex_to_7_seg.v
+!i122 145
+L0 1 21
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 OP;L;2022.3;75
+r1
+!s85 0
+31
+Z4 !s108 1760815758.000000
+!s107 C:/Users/miles/Documents/School/01_HD/StateMachine/hex_to_7_seg.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/StateMachine/hex_to_7_seg.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+vStateMachine
+R0
+!i10b 1
+!s100 <a]nL2C89DhjQhe4d[Kk<2
+IG?MeV6@TZX]SOdg[Vj=l:3
+R1
+w1760815753
+8C:\Users\miles\Documents\School\01_HD\StateMachine\StateMachine.v
+FC:\Users\miles\Documents\School\01_HD\StateMachine\StateMachine.v
+!i122 144
+L0 1 64
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\StateMachine\StateMachine.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\StateMachine\StateMachine.v|
+!i113 1
+R5
+R6
+n@state@machine
+vtb_StateMachine
+R0
+!i10b 1
+!s100 AJ:n^fzHPHAWL:LOUWITO1
+IZcF0J@_0TLeCLkakL=OPe1
+R1
+w1760815429
+8C:\Users\miles\Documents\School\01_HD\StateMachine\tb_StateMachine.v
+FC:\Users\miles\Documents\School\01_HD\StateMachine\tb_StateMachine.v
+!i122 143
+L0 4 36
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\StateMachine\tb_StateMachine.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\StateMachine\tb_StateMachine.v|
+!i113 1
+R5
+R6
+ntb_@state@machine
+vtb_Timer
+R0
+!i10b 1
+!s100 O8nR6`Ml>TfaE:T`b9CbS3
+I9dgzcNLS8L3O=R]ZE][b:0
+R1
+w1760813049
+8C:\Users\miles\Documents\School\01_HD\StateMachine\tb_Timer.v
+FC:\Users\miles\Documents\School\01_HD\StateMachine\tb_Timer.v
+!i122 147
+L0 3 22
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\StateMachine\tb_Timer.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\StateMachine\tb_Timer.v|
+!i113 1
+R5
+R6
+ntb_@timer
+vTimer
+R0
+!i10b 1
+!s100 dm=4:g[QR;kzOUWdbeLM>0
+I4CnF7630h032o2ZHzARV]1
+R1
+w1760807300
+8C:\Users\miles\Documents\School\01_HD\StateMachine\Timer.v
+FC:\Users\miles\Documents\School\01_HD\StateMachine\Timer.v
+!i122 146
+L0 3 28
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\StateMachine\Timer.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\StateMachine\Timer.v|
+!i113 1
+R5
+R6
+n@timer

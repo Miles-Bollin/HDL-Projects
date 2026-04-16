@@ -1,0 +1,36 @@
+C:/Users/miles/Documents/School/01_HD/StateMachine/StateMachine.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\StateMachine\StateMachine.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module StateMachine
+
+Top level modules:
+	StateMachine
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/StateMachine/tb_Timer.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\StateMachine\tb_Timer.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_Timer
+
+Top level modules:
+	tb_Timer
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/StateMachine/tb_StateMachine.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\StateMachine\tb_StateMachine.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_StateMachine
+
+Top level modules:
+	tb_StateMachine
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/StateMachine/hex_to_7_seg.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/StateMachine/hex_to_7_seg.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module hex_to_7_seg
+
+Top level modules:
+	hex_to_7_seg
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/StateMachine/Timer.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\StateMachine\Timer.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module Timer
+
+Top level modules:
+	Timer
+
+} {} {}}

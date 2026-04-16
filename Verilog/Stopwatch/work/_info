@@ -1,0 +1,441 @@
+m255
+K4
+z2
+!s11f vlog 2022.3 2022.07, Jul 18 2022
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/modelsim_dlx64_2022.3/examples
+vbutton
+Z0 !s110 1759694467
+!i10b 1
+!s100 b>M15?6bUGHR]YE=l7@E60
+IB^`=o:M7nOSE<OfIYFJjJ3
+Z1 dC:/Users/miles/Documents/School/01_HD/Stopwatch
+w1759689294
+8C:\Users\miles\Documents\School\01_HD\Stopwatch\button.v
+FC:\Users\miles\Documents\School\01_HD\Stopwatch\button.v
+!i122 573
+L0 1 30
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 OP;L;2022.3;75
+r1
+!s85 0
+31
+Z4 !s108 1759694467.000000
+!s107 C:\Users\miles\Documents\School\01_HD\Stopwatch\button.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\Stopwatch\button.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+vCounter_3bit
+!s110 1760199064
+!i10b 1
+!s100 hF5nS?[PbE7B6DKE]ZJ`G0
+IhYa4N??`MRR<=8^JBYa<l3
+R1
+w1760199056
+Z7 8C:\Users\miles\Documents\School\01_HD\Stopwatch\Counter_4bit.v
+Z8 FC:\Users\miles\Documents\School\01_HD\Stopwatch\Counter_4bit.v
+!i122 600
+L0 2 19
+R2
+R3
+r1
+!s85 0
+31
+Z9 !s108 1760199064.000000
+Z10 !s107 C:\Users\miles\Documents\School\01_HD\Stopwatch\Counter_4bit.v|
+Z11 !s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\Stopwatch\Counter_4bit.v|
+!i113 1
+R5
+R6
+n@counter_3bit
+vCounter_4bit
+Z12 !s110 1760208429
+!i10b 1
+!s100 c8KCV:W12K3^6[VY?QW<72
+IACl]O6[F^iflhijzoETFg1
+R1
+w1760207191
+R7
+R8
+!i122 815
+Z13 L0 2 28
+R2
+R3
+r1
+!s85 0
+31
+Z14 !s108 1760208429.000000
+R10
+R11
+!i113 1
+R5
+R6
+n@counter_4bit
+vEdgeDetector
+Z15 !s110 1760208428
+!i10b 1
+!s100 NFk20^CX?_U=YPW4[Ld5M1
+IdFNT_]]8g_9PAKfilfP^>0
+R1
+w1759692397
+8C:/Users/miles/Documents/School/01_HD/Stopwatch/EdgeDetector.v
+FC:/Users/miles/Documents/School/01_HD/Stopwatch/EdgeDetector.v
+!i122 805
+Z16 L0 3 17
+R2
+R3
+r1
+!s85 0
+31
+Z17 !s108 1760208428.000000
+!s107 C:/Users/miles/Documents/School/01_HD/Stopwatch/EdgeDetector.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/Stopwatch/EdgeDetector.v|
+!i113 1
+R5
+R6
+n@edge@detector
+vhex_to_7_seg
+R15
+!i10b 1
+!s100 Ij57TUdURhz][4]Mb`NHY3
+IbNBgkO^dhMH[<2FGV?3J<2
+R1
+w1759679111
+8C:/Users/miles/Documents/School/01_HD/Stopwatch/hex_to_7_seg.v
+FC:/Users/miles/Documents/School/01_HD/Stopwatch/hex_to_7_seg.v
+!i122 809
+L0 1 21
+R2
+R3
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/miles/Documents/School/01_HD/Stopwatch/hex_to_7_seg.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/Stopwatch/hex_to_7_seg.v|
+!i113 1
+R5
+R6
+vStopwatch
+R15
+!i10b 1
+!s100 R^RO8^n`NP[dNIVL1C0L[1
+I7dfV[6fnPjYjDkZa[Nmb70
+R1
+w1760208422
+8C:\Users\miles\Documents\School\01_HD\Stopwatch\Stopwatch.v
+FC:\Users\miles\Documents\School\01_HD\Stopwatch\Stopwatch.v
+!i122 808
+L0 1 46
+R2
+R3
+r1
+!s85 0
+31
+R17
+!s107 C:\Users\miles\Documents\School\01_HD\Stopwatch\Stopwatch.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\Stopwatch\Stopwatch.v|
+!i113 1
+R5
+R6
+n@stopwatch
+vstopwatch
+!s110 1759675387
+!i10b 1
+!s100 ?hU[fo=38:^D2@@LIJ1dm1
+Izjjn3^7aNlAc9PH<GiE4?2
+R1
+w1759675381
+8C:\Users\miles\Documents\School\01_HD\Stopwatch\stopwatch.v
+FC:\Users\miles\Documents\School\01_HD\Stopwatch\stopwatch.v
+!i122 31
+L0 1 9
+R2
+R3
+r1
+!s85 0
+31
+!s108 1759675386.000000
+!s107 C:\Users\miles\Documents\School\01_HD\Stopwatch\stopwatch.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\Stopwatch\stopwatch.v|
+!i113 1
+R5
+R6
+vSynchronizer
+R15
+!i10b 1
+!s100 MSaO9W`Kj9oARHz]3gXFf0
+I37z^BZgfVA7VJTNT8RYTg2
+R1
+w1759673653
+8C:/Users/miles/Documents/School/01_HD/Stopwatch/Synchronizer.v
+FC:/Users/miles/Documents/School/01_HD/Stopwatch/Synchronizer.v
+!i122 806
+L0 3 14
+R2
+R3
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/miles/Documents/School/01_HD/Stopwatch/Synchronizer.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/Stopwatch/Synchronizer.v|
+!i113 1
+R5
+R6
+n@synchronizer
+vt_flipflop
+R15
+!i10b 1
+!s100 FGZ;j_jb5KJ5IR]PO]Z`A0
+IE4ihA^Z0o8UoSKCPiW8M;0
+R1
+w1759694115
+8C:/Users/miles/Documents/School/01_HD/Stopwatch/t_flipflop.v
+FC:/Users/miles/Documents/School/01_HD/Stopwatch/t_flipflop.v
+!i122 810
+L0 1 16
+R2
+R3
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/miles/Documents/School/01_HD/Stopwatch/t_flipflop.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/Stopwatch/t_flipflop.v|
+!i113 1
+R5
+R6
+vtb_button
+R0
+!i10b 1
+!s100 U[1cj=<=[zC`L5:8GDEQV1
+I<@MOhmJ2JQlPC3[AheRMA1
+R1
+w1759687950
+8C:\Users\miles\Documents\School\01_HD\Stopwatch\tb_button.v
+FC:\Users\miles\Documents\School\01_HD\Stopwatch\tb_button.v
+!i122 574
+L0 3 21
+R2
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\Users\miles\Documents\School\01_HD\Stopwatch\tb_button.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\Stopwatch\tb_button.v|
+!i113 1
+R5
+R6
+vtb_Counter_3bit
+!s110 1760199065
+!i10b 1
+!s100 LTndU>1zlW3I7XlP9`4]=3
+ISmoV>2FFBVPYAajZnlSgj3
+R1
+w1760199055
+Z18 8C:\Users\miles\Documents\School\01_HD\Stopwatch\tb_Counter_4bit.v
+Z19 FC:\Users\miles\Documents\School\01_HD\Stopwatch\tb_Counter_4bit.v
+!i122 601
+L0 5 23
+R2
+R3
+r1
+!s85 0
+31
+R9
+Z20 !s107 C:\Users\miles\Documents\School\01_HD\Stopwatch\tb_Counter_4bit.v|
+Z21 !s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\Stopwatch\tb_Counter_4bit.v|
+!i113 1
+R5
+R6
+ntb_@counter_3bit
+vtb_Counter_4bit
+R12
+!i10b 1
+!s100 a0`3DMia`=K@DSD;XB?`72
+I]WoVlR:za2Q@aKD9<BJPY1
+R1
+w1760200537
+R18
+R19
+!i122 816
+L0 5 24
+R2
+R3
+r1
+!s85 0
+31
+R14
+R20
+R21
+!i113 1
+R5
+R6
+ntb_@counter_4bit
+vtb_EdgeDetector
+R15
+!i10b 1
+!s100 1EVUm5IT<hG^P68:<IS9_0
+I2:1kHE<[?UmYO9YkIaY@;1
+R1
+w1759689992
+8C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_EdgeDetector.v
+FC:/Users/miles/Documents/School/01_HD/Stopwatch/tb_EdgeDetector.v
+!i122 812
+Z22 L0 3 23
+R2
+R3
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_EdgeDetector.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_EdgeDetector.v|
+!i113 1
+R5
+R6
+ntb_@edge@detector
+vtb_hex_to_7_seg
+R15
+!i10b 1
+!s100 ]hLJc7Y>>TmZFzc4Xf0[S3
+IcW_BN><_H^hcRaeG162BR3
+R1
+w1759674937
+8C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_hex_to_7-seg.v
+FC:/Users/miles/Documents/School/01_HD/Stopwatch/tb_hex_to_7-seg.v
+!i122 807
+R16
+R2
+R3
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_hex_to_7-seg.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_hex_to_7-seg.v|
+!i113 1
+R5
+R6
+vtb_Stopwatch
+R12
+!i10b 1
+!s100 cdgBS>J;a^1RC>FU712cD0
+IP?0BMIVC6?<d5VP7F2>k;2
+R1
+w1759693576
+8C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Stopwatch.v
+FC:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Stopwatch.v
+!i122 814
+L0 3 31
+R2
+R3
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Stopwatch.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Stopwatch.v|
+!i113 1
+R5
+R6
+ntb_@stopwatch
+vtb_Synchronizer
+R12
+!i10b 1
+!s100 ?U?h15b6;M=lbz0aQ`2J^1
+ISa^jP3V;PP;Co;3O]FeBV3
+R1
+w1759690361
+8C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Synchronizer.v
+FC:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Synchronizer.v
+!i122 813
+R22
+R2
+R3
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Synchronizer.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Synchronizer.v|
+!i113 1
+R5
+R6
+ntb_@synchronizer
+vtb_t_flipflop
+R15
+!i10b 1
+!s100 =[`JfakzOj`SAIGRR59Rj1
+I=AVJ:k94b>?1l3de?^Y:40
+R1
+w1759690637
+8C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_t_flipflop.v
+FC:/Users/miles/Documents/School/01_HD/Stopwatch/tb_t_flipflop.v
+!i122 811
+L0 3 26
+R2
+R3
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_t_flipflop.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_t_flipflop.v|
+!i113 1
+R5
+R6
+vtb_Timer_100ms
+R12
+!i10b 1
+!s100 J?LO2a@QCOKC^:hgW>U6D0
+IHbcCBI:9;IB=z`haW`Maf0
+R1
+w1760199468
+8C:\Users\miles\Documents\School\01_HD\Stopwatch\tb_Timer_100ms.v
+FC:\Users\miles\Documents\School\01_HD\Stopwatch\tb_Timer_100ms.v
+!i122 818
+L0 4 20
+R2
+R3
+r1
+!s85 0
+31
+R14
+!s107 C:\Users\miles\Documents\School\01_HD\Stopwatch\tb_Timer_100ms.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\Stopwatch\tb_Timer_100ms.v|
+!i113 1
+R5
+R6
+ntb_@timer_100ms
+vTimer_100ms
+R12
+!i10b 1
+!s100 BBF;JbfKA4^kYYi>ni]V^3
+IY`1DYPTJ>J4^lK>APBn1[1
+R1
+w1760205854
+8C:\Users\miles\Documents\School\01_HD\Stopwatch\Timer_100ms.v
+FC:\Users\miles\Documents\School\01_HD\Stopwatch\Timer_100ms.v
+!i122 817
+R13
+R2
+R3
+r1
+!s85 0
+31
+R14
+!s107 C:\Users\miles\Documents\School\01_HD\Stopwatch\Timer_100ms.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\miles\Documents\School\01_HD\Stopwatch\Timer_100ms.v|
+!i113 1
+R5
+R6
+n@timer_100ms

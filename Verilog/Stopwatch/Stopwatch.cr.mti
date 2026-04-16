@@ -1,0 +1,92 @@
+C:/Users/miles/Documents/School/01_HD/Stopwatch/t_flipflop.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/Stopwatch/t_flipflop.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module t_flipflop
+
+Top level modules:
+	t_flipflop
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/Stopwatch/EdgeDetector.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/Stopwatch/EdgeDetector.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module EdgeDetector
+
+Top level modules:
+	EdgeDetector
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/Stopwatch/Stopwatch.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\Stopwatch\Stopwatch.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module Stopwatch
+
+Top level modules:
+	Stopwatch
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Counter_4bit.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\Stopwatch\tb_Counter_4bit.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_Counter_4bit
+
+Top level modules:
+	tb_Counter_4bit
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/Stopwatch/Timer_100ms.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\Stopwatch\Timer_100ms.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module Timer_100ms
+
+Top level modules:
+	Timer_100ms
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/Stopwatch/Counter_4bit.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\Stopwatch\Counter_4bit.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module Counter_4bit
+
+Top level modules:
+	Counter_4bit
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Stopwatch.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Stopwatch.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_Stopwatch
+
+Top level modules:
+	tb_Stopwatch
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Synchronizer.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Synchronizer.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_Synchronizer
+
+Top level modules:
+	tb_Synchronizer
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_EdgeDetector.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_EdgeDetector.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_EdgeDetector
+
+Top level modules:
+	tb_EdgeDetector
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_t_flipflop.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_t_flipflop.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_t_flipflop
+
+Top level modules:
+	tb_t_flipflop
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_Timer_100ms.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\Stopwatch\tb_Timer_100ms.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_Timer_100ms
+
+Top level modules:
+	tb_Timer_100ms
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/Stopwatch/Synchronizer.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/Stopwatch/Synchronizer.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module Synchronizer
+
+Top level modules:
+	Synchronizer
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_hex_to_7-seg.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/Stopwatch/tb_hex_to_7-seg.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_hex_to_7_seg
+
+Top level modules:
+	tb_hex_to_7_seg
+
+} {} {}}

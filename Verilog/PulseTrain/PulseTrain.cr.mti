@@ -1,0 +1,43 @@
+C:/Users/miles/Documents/School/01_HD/StateMachine/tb_Timer.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/StateMachine/tb_Timer.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_Timer
+
+Top level modules:
+	tb_Timer
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/PulseTrain/Timer.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/PulseTrain/Timer.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module Timer
+
+Top level modules:
+	Timer
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/PulseTrain/tb_PulseTrain2.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\PulseTrain\tb_PulseTrain2.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_PulseTrain2
+
+Top level modules:
+	tb_PulseTrain2
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/PulseTrain/PulseTrain.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\PulseTrain\PulseTrain.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module PulseTrain
+
+Top level modules:
+	PulseTrain
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/PulseTrain/tb_PulseTrain.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/PulseTrain/tb_PulseTrain.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_PulseTrain
+
+Top level modules:
+	tb_PulseTrain
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/00_Generic_Modules/EdgeDetector.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/00_Generic_Modules/EdgeDetector.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module EdgeDetector
+
+Top level modules:
+	EdgeDetector
+
+} {} {}}

@@ -1,0 +1,64 @@
+C:/Users/miles/Documents/School/01_HD/01_MorseCode/StateMachine_Morse.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\01_MorseCode\StateMachine_Morse.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module StateMachine_Morse
+
+Top level modules:
+	StateMachine_Morse
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/01_MorseCode/EdgeDetector.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/01_MorseCode/EdgeDetector.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module EdgeDetector
+
+Top level modules:
+	EdgeDetector
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/01_MorseCode/shift_reg.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\01_MorseCode\shift_reg.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module shift_reg
+
+Top level modules:
+	shift_reg
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/01_MorseCode/tb_StateMachine_Morse.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_StateMachine_Morse.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_StateMachine_Morse
+
+Top level modules:
+	tb_StateMachine_Morse
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/01_MorseCode/tb_shift_reg.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_shift_reg.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_shift_reg
+
+Top level modules:
+	tb_shift_reg
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/01_MorseCode/MorseCode.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\01_MorseCode\MorseCode.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module MorseCode
+
+Top level modules:
+	MorseCode
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/01_MorseCode/Timer.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/01_MorseCode/Timer.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module Timer
+
+Top level modules:
+	Timer
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/01_MorseCode/Synchronizer.v {1 {vlog -work work -stats=none C:/Users/miles/Documents/School/01_HD/01_MorseCode/Synchronizer.v
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module Synchronizer
+
+Top level modules:
+	Synchronizer
+
+} {} {}} C:/Users/miles/Documents/School/01_HD/01_MorseCode/tb_MorseCode.v {1 {vlog -work work -stats=none {C:\Users\miles\Documents\School\01_HD\01_MorseCode\tb_MorseCode.v}
+Model Technology ModelSim DE-64 vlog 2022.3 Compiler 2022.07 Jul 18 2022
+-- Compiling module tb_MorseCode
+
+Top level modules:
+	tb_MorseCode
+
+} {} {}}

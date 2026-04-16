@@ -1,0 +1,12 @@
+module UART (
+	input wire CLOCK_50,
+	input wire [9:0] SW,
+	output wire [35:0] GPIO
+
+);
+
+	wire reset = SW[0];
+	wire testOut;
+Timer_8_68us uartTime (.CLOCK_50(CLOCK_50), .reset(reset), .rollover(testOut), .count());
+assign GPIO = {34'b0, testOut, 1'b0};
+endmodule
